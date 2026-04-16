@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/playerFragment"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="Putar" />
+    <item
+        android:id="@+id/soundFragment"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="Efek" />
+    <item
+        android:id="@+id/recorderFragment"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="Rekam" />
+</menu>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">MiniPlayer</string>
+    <string name="title_player">Putar Lagu</string>
+    <string name="title_sound">Efek Suara</string>
+    <string name="title_recorder">Rekam Suara</string>
+    <string name="now_playing">Now Playing: Sample Song</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="volume">Volume</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="effect_1">Effect 1</string>
+    <string name="effect_2">Effect 2</string>
+    <string name="effect_3">Effect 3</string>
+    <string name="voice_recorder">Voice Recorder</string>
+    <string name="status_ready">Status: Ready</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="play_recording">Play Recording</string>
+</resources>
